@@ -1,0 +1,142 @@
+/* ==========================================================================
+   LongLe Dev V3 — Responsive Adaptations
+   ========================================================================== */
+
+/* Tablet (<= 1080px) */
+@media (max-width: 1080px) {
+  :root {
+    --sidebar-width: 244px;
+  }
+
+  .page-content {
+    padding: 28px 24px 48px;
+  }
+
+  .topbar {
+    padding: 0 24px;
+  }
+
+  .site-footer {
+    padding: 20px 24px 28px;
+  }
+
+  .about-hero-grid {
+    grid-template-columns: 290px 1fr;
+  }
+
+  .overview-split {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Mobile & Compact Drawer (<= 860px) */
+@media (max-width: 860px) {
+  :root {
+    --blur-glass: blur(12px) saturate(125%);
+    --blur-strong: blur(16px) saturate(135%);
+  }
+
+  .sidebar {
+    transform: translateX(-100%);
+    transition: transform var(--t-med) var(--ease-out);
+    width: min(286px, 84vw);
+  }
+
+  .sidebar.is-open {
+    transform: translateX(0);
+  }
+
+  .sidebar-close {
+    display: inline-flex;
+  }
+
+  .app-main {
+    margin-left: 0;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+  }
+
+  .topbar {
+    padding: 0 16px;
+    height: 64px;
+  }
+
+  .topbar-search {
+    display: none;
+  }
+
+  .avatar-name {
+    display: none;
+  }
+
+  .avatar-chip {
+    padding: 4px;
+  }
+
+  .page-content {
+    padding: 22px 16px 40px;
+  }
+
+  .site-footer {
+    padding: 18px 16px 26px;
+  }
+
+  .hero-panel {
+    padding: 26px 22px;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .projects-grid,
+  .contact-grid,
+  .about-hero-grid,
+  .about-sections-grid,
+  .info-list,
+  .interests-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .portrait-frame {
+    min-height: 260px;
+  }
+
+  .profile-panel,
+  .about-card,
+  .contact-card,
+  .project-card {
+    padding: 20px;
+  }
+
+  .filter-toolbar {
+    padding: 14px 16px;
+  }
+
+  .project-search-wrap {
+    flex: 1 1 100%;
+    min-width: 0;
+  }
+
+  .toast {
+    left: 16px;
+    right: 16px;
+    bottom: 16px;
+    max-width: none;
+  }
+}
+
+/* Very small screens (<= 420px) */
+@media (max-width: 420px) {
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .breadcrumb-root,
+  .breadcrumb-sep {
+    display: none;
+  }
+}

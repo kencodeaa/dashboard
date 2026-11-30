@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Me — LongLe Dev</title>
+  <meta name="description" content="Personal profile, story, interests, and journey of Long Le." />
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body data-page="about" data-page-title="About Me — Về tôi">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <div class="ambient-backdrop" aria-hidden="true">
+    <div class="ambient-orb ambient-orb--one"></div>
+    <div class="ambient-orb ambient-orb--two"></div>
+    <div class="ambient-grid"></div>
+  </div>
+
+  <div class="app-shell">
+    <div id="sidebar-mount"></div>
+
+    <div class="app-main">
+      <div id="topbar-mount"></div>
+
+      <main class="page-content" id="main-content">
+        <!-- TWO-COLUMN PROFILE SECTION -->
+        <section class="about-hero-grid reveal" aria-labelledby="about-heading">
+          <!-- LEFT COLUMN — PERSONAL PHOTO PLACEHOLDER -->
+          <div class="glass-panel portrait-panel">
+            <div class="portrait-frame" id="portrait-frame"></div>
+          </div>
+
+          <!-- RIGHT COLUMN — PERSONAL INFORMATION -->
+          <div class="glass-panel profile-panel">
+            <div>
+              <span class="eyebrow">Personal Information — Thông tin cá nhân</span>
+              <h1 class="hero-title" id="about-heading" style="margin-top:8px; font-size: clamp(1.8rem, 3vw, 2.4rem);">
+                About Me <span class="vi-note" style="font-weight:500;">/ Về tôi</span>
+              </h1>
+            </div>
+
+            <div class="info-list">
+              <div class="info-row">
+                <div class="info-label">Full Name</div>
+                <div class="info-value" id="info-fullname">Long Le</div>
+              </div>
+              <div class="info-row">
+                <div class="info-label">Nickname</div>
+                <div class="info-value info-value--empty" id="info-nickname">[Empty Placeholder]</div>
+              </div>
+              <div class="info-row">
+                <div class="info-label">Location</div>
+                <div class="info-value info-value--empty" id="info-location">[Empty Placeholder]</div>
+              </div>
+              <div class="info-row">
+                <div class="info-label">Education</div>
+                <div class="info-value info-value--empty" id="info-education">[Empty Placeholder]</div>
+              </div>
+              <div class="info-row info-row--wide">
+                <div class="info-label">Main Interests</div>
+                <div class="info-value info-value--empty" id="info-interests">[Empty Placeholder]</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- BELOW PROFILE SECTIONS -->
+        <section class="about-sections-grid">
+          <!-- A. MY STORY -->
+          <article class="glass-panel about-card about-card--full reveal">
+            <h2 class="section-title">My Story</h2>
+            <p class="section-subtitle">Câu chuyện cá nhân — Editable introduction in English &amp; Vietnamese.</p>
+            <div class="story-copy" style="margin-top:14px;">
+              <p id="about-story-en"></p>
+              <p class="vi-note" id="about-story-vi"></p>
+            </div>
+          </article>
+
+          <!-- B. SKILLS & TECHNOLOGIES -->
+          <article class="glass-panel about-card reveal">
+            <h2 class="section-title">Skills &amp; Technologies</h2>
+            <p class="section-subtitle">Kỹ năng &amp; công nghệ — Editable placeholders in <code>js/config.js</code>.</p>
+            <div class="project-tags" id="about-skills-list" style="margin-top:16px;"></div>
+          </article>
+
+          <!-- C. MY INTERESTS -->
+          <article class="glass-panel about-card reveal">
+            <h2 class="section-title">My Interests</h2>
+            <p class="section-subtitle">Sở thích &amp; lĩnh vực quan tâm.</p>
+            <div class="interests-grid" id="about-interests-grid"></div>
+          </article>
+
+          <!-- D. MY JOURNEY -->
+          <article class="glass-panel about-card about-card--full reveal">
+            <h2 class="section-title">My Journey</h2>
+            <p class="section-subtitle">Hành trình phát triển — Clean timeline ready for real milestones.</p>
+            <div class="timeline" id="about-journey-timeline"></div>
+          </article>
+        </section>
+      </main>
+
+      <div id="footer-mount"></div>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

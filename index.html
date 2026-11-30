@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Overview — LongLe Dev</title>
+  <meta name="description" content="LongLe Dev — Personal Developer Portfolio and Product Showcase by Long Le." />
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body data-page="overview" data-page-title="Overview — Tổng quan">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <div class="ambient-backdrop" aria-hidden="true">
+    <div class="ambient-orb ambient-orb--one"></div>
+    <div class="ambient-orb ambient-orb--two"></div>
+    <div class="ambient-grid"></div>
+  </div>
+
+  <div class="app-shell">
+    <div id="sidebar-mount"></div>
+
+    <div class="app-main">
+      <div id="topbar-mount"></div>
+
+      <main class="page-content" id="main-content">
+        <!-- A. HERO SECTION -->
+        <section class="glass-panel hero-panel reveal" aria-labelledby="hero-heading">
+          <span class="eyebrow">Overview — Tổng quan</span>
+          <h1 class="hero-title" id="hero-heading">
+            Hello, I'm <span class="text-gradient">Long Le.</span>
+          </h1>
+          <p class="hero-lead">Building ideas into digital experiences.</p>
+          <p class="hero-vi">
+            Không gian cá nhân nơi tôi thiết kế, thử nghiệm và xây dựng các sản phẩm số độc lập — kết hợp giữa công nghệ hiện đại, tính trực quan và tinh thần sáng tạo liên tục.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="products.html" data-page-link>
+              <span>Explore Projects</span>
+            </a>
+            <a class="btn btn-glass" href="about.html" data-page-link>
+              <span>About Me</span>
+            </a>
+          </div>
+        </section>
+
+        <!-- B. STATISTICS -->
+        <section class="stats-grid reveal" aria-label="Portfolio statistics">
+          <div class="glass-card stat-card stat-card--accent">
+            <span class="stat-label">Total Projects</span>
+            <span class="stat-value" id="stat-total">--</span>
+            <span class="stat-sub">Tổng số dự án trong hệ sinh thái</span>
+          </div>
+          <div class="glass-card stat-card">
+            <span class="stat-label">Available Projects</span>
+            <span class="stat-value" id="stat-available">--</span>
+            <span class="stat-sub">Sản phẩm đã phát hành trực tuyến</span>
+          </div>
+          <div class="glass-card stat-card">
+            <span class="stat-label">In Development</span>
+            <span class="stat-value" id="stat-development">--</span>
+            <span class="stat-sub">Dự án đang tiếp tục phát triển</span>
+          </div>
+        </section>
+
+        <!-- C. FEATURED PROJECTS -->
+        <section class="section-block" aria-labelledby="featured-heading">
+          <div class="section-header">
+            <div>
+              <h2 class="section-title" id="featured-heading">Featured Projects</h2>
+              <p class="section-subtitle">Dự án nổi bật — Independent digital products built under LongLe Dev.</p>
+            </div>
+            <a class="btn btn-glass btn-sm" href="products.html" data-page-link>
+              View All Projects →
+            </a>
+          </div>
+          <div class="projects-grid" id="featured-projects-grid"></div>
+        </section>
+
+        <!-- D. CURRENTLY BUILDING & E. RECENT UPDATES -->
+        <section class="section-block overview-split" aria-label="Development activity">
+          <div class="glass-panel about-card reveal">
+            <div class="section-header" style="margin-bottom: 16px;">
+              <div>
+                <h2 class="section-title">Currently Building</h2>
+                <p class="section-subtitle">Đang phát triển — Active projects in progress.</p>
+              </div>
+            </div>
+            <div class="building-list" id="currently-building-list"></div>
+          </div>
+
+          <div class="glass-panel about-card reveal">
+            <div class="section-header" style="margin-bottom: 16px;">
+              <div>
+                <h2 class="section-title">Recent Updates</h2>
+                <p class="section-subtitle">Cập nhật gần đây — Future release logs and notes.</p>
+              </div>
+            </div>
+            <div id="recent-updates-list"></div>
+          </div>
+        </section>
+      </main>
+
+      <div id="footer-mount"></div>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
