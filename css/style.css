@@ -54,9 +54,9 @@
   --t-med: 280ms;
   --t-slow: 460ms;
 
-  /* Blur */
-  --blur-glass: blur(18px) saturate(135%);
-  --blur-strong: blur(24px) saturate(150%);
+  /*  Optimized Blur */
+  --blur-glass: blur(10px) saturate(125%);
+  --blur-strong: blur(14px) saturate(135%);
 }
 
 /* Reset */
